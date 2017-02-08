@@ -1,2 +1,2 @@
 Welcome to the pis-debugTool wiki!
-here is android bugreport revert tool and skill
+here is android bugreport revert tool and skill, just wait for update
